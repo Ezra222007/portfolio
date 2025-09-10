@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ezra's Portfolio - About</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #1e90ff;
+      color: #fff;
+      padding: 20px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    header nav {
+      width: 90%;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header nav h1 {
+      font-size: 1.8rem;
+    }
+
+    header nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    header nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    header nav ul li a:hover {
+      color: #ffd700;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 50px auto;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .about-me h2 {
+      font-size: 2rem;
+      color: #1e90ff;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #1e90ff;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .about-me p {
+      margin-bottom: 15px;
+    }
+
+    .about-me h3 {
+      margin-top: 20px;
+      color: #333;
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-bottom: 15px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    /* Skill bars */
+    .skills {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .skill {
+      background-color: #ddd;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 20px;
+    }
+
+    .skill span {
+      display: block;
+      height: 100%;
+      text-align: right;
+      padding-right: 10px;
+      line-height: 20px;
+      color: #fff;
+      font-size: 0.9rem;
+      border-radius: 20px;
+    }
+
+    .frontend { width: 90%; background-color: #1e90ff; }
+    .backend { width: 80%; background-color: #ff6347; }
+    .tools { width: 85%; background-color: #32cd32; }
+
+    footer {
+      background-color: #1e90ff;
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 50px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .container {
+        margin: 30px auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <h1>Ezra's Portfolio</h1>
+      <ul>
+        <li><a href="index.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <div class="container">
+    <section class="about-me">
+      <h2>About Me</h2>
+      <p>Hello 👋, I’m <strong>Ezra</strong>, a professional software developer from Rwanda specializing in full-stack web development. I create efficient, scalable, and user-friendly applications that solve real-world problems. My journey started with curiosity about how websites and apps work, and now I’m building solutions that help businesses grow online.</p>
+
+      <h3>Professional Mindset</h3>
+      <p>I believe in continuous learning, clean code, and collaborating effectively with teams. My approach is to deeply understand the problem before coding and deliver high-quality, maintainable solutions.</p>
+<h3>Technical Expertise</h3>
+<div class="skills">
+  <!-- Frontend Skills -->
+  <div class="skill"><span class="frontend">HTML, CSS, JavaScript, React, Tailwind CSS, Next.js, Redux, TypeScript</span></div>
+
+  <!-- Backend Skills -->
+  <div class="skill"><span class="backend">Node.js, Express.js, MongoDB, MySQL, PostgreSQL, RESTful APIs, GraphQL, Python (Flask/Django)</span></div>
+
+  <!-- Machine Learning & Data Skills -->
+  <div class="skill"><span class="ml">Python: NumPy, Pandas, Scikit-learn, TensorFlow, Machine Learning & Data Analysis</span></div>
+
+  <!-- Tools & Others -->
+  <div class="skill"><span class="tools">Git, GitHub, VSCode, Figma, Docker, Agile Methodologies, Unit Testing</span></div>
+</div>
+
+<h3>Notable Projects</h3>
+<ul>
+  <li><strong>Student Management System:</strong> Full-stack CRUD application using React and Node.js/MongoDB.</li>
+  <li><strong>Portfolio Website:</strong> Responsive personal portfolio showcasing skills and projects.</li>
+  <li><strong>Mini-games & Fun Projects:</strong> Interactive web apps for experimenting with new tech.</li>
+  <li><strong>Machine Learning Project:</strong> Predictive model using Python, Scikit-learn, and TensorFlow to analyze datasets and make data-driven predictions.</li>
+  <li><strong>Data Analysis Project:</strong> Python scripts using Pandas and Matplotlib to clean, visualize, and interpret complex datasets.</li>
+</ul>
+
+
+      <h3>Personal Interests</h3>
+      <ul>
+        <li>Playing basketball 🏀 to stay active and teamwork skills</li>
+        <li>Gaming 🎮 to improve strategy and creativity</li>
+        <li>Reading tech blogs & tutorials to stay updated</li>
+        <li>Conducting research and learning new technologies</li>
+      </ul>
+
+      <h3>Vision & Goals</h3>
+      <p>My goal is to grow as a software developer, contribute to meaningful projects, and mentor aspiring developers. I aim to build web applications that improve people's lives and help businesses succeed online.</p>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ezra | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

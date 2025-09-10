@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ezra's Portfolio - Projects</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #1e90ff;
+      color: #fff;
+      padding: 20px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    header nav {
+      width: 90%;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header nav h1 {
+      font-size: 1.8rem;
+    }
+
+    header nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    header nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    header nav ul li a:hover {
+      color: #ffd700;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 50px auto;
+    }
+
+    h2 {
+      font-size: 2rem;
+      color: #1e90ff;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #1e90ff;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .project-section {
+      margin-bottom: 40px;
+    }
+
+    .project-section h3 {
+      color: #1e90ff;
+      margin-bottom: 15px;
+      border-bottom: 1px solid #1e90ff;
+      padding-bottom: 5px;
+    }
+
+    .project {
+      background-color: #fff;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-left: 5px solid #1e90ff;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .project p {
+      margin-bottom: 8px;
+    }
+
+    .project span {
+      font-weight: bold;
+      color: #555;
+    }
+
+    footer {
+      background-color: #1e90ff;
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      header nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <h1>Ezra's Portfolio</h1>
+      <ul>
+        <li><a href="index.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Projects Section -->
+  <div class="container">
+    <h2>My Projects</h2>
+
+    <!-- Web Development Projects -->
+    <div class="project-section">
+      <h3>Web Development</h3>
+      <div class="project">
+        <h4>Student Management System</h4>
+        <p>A full-stack CRUD application built with React, Node.js, and MongoDB for managing student records efficiently.</p>
+        <p><span>Technologies:</span> React, Node.js, Express, MongoDB, CSS</p>
+      </div>
+      <div class="project">
+        <h4>Portfolio Website</h4>
+        <p>My personal responsive portfolio showcasing my skills, projects, and contact information.</p>
+        <p><span>Technologies:</span> HTML, CSS, JavaScript, React, Tailwind CSS</p>
+      </div>
+      <div class="project">
+        <h4>Mini-games & Fun Projects</h4>
+        <p>Small interactive web apps built for learning, experimentation, and fun.</p>
+        <p><span>Technologies:</span> HTML, CSS, JavaScript, React</p>
+      </div>
+    </div>
+
+    <!-- Machine Learning Projects -->
+    <div class="project-section">
+      <h3>Machine Learning</h3>
+      <div class="project">
+        <h4>Predictive Model</h4>
+        <p>Developed a predictive model using Python, Scikit-learn, and TensorFlow to analyze datasets and generate insights.</p>
+        <p><span>Technologies:</span> Python, Scikit-learn, TensorFlow, Pandas</p>
+      </div>
+      <div class="project">
+        <h4>Data Analysis Project</h4>
+        <p>Python scripts using Pandas and Matplotlib to clean, visualize, and interpret complex datasets.</p>
+        <p><span>Technologies:</span> Python, Pandas, Matplotlib</p>
+      </div>
+    </div>
+
+    <!-- AI & Deep Learning Projects -->
+    <div class="project-section">
+      <h3>AI & Deep Learning</h3>
+      <div class="project">
+        <h4>AI Chatbot</h4>
+        <p>Developed an AI-powered chatbot that answers user queries using natural language processing techniques. Implemented text preprocessing, intent recognition, and response generation.</p>
+        <p><span>Technologies:</span> Python, TensorFlow, NLTK, Scikit-learn</p>
+      </div>
+      <div class="project">
+        <h4>Image Classification with Deep Learning</h4>
+        <p>Built a convolutional neural network (CNN) to classify images from a dataset with high accuracy. Experimented with different architectures and optimization techniques.</p>
+        <p><span>Technologies:</span> Python, TensorFlow, Keras, NumPy, Matplotlib</p>
+      </div>
+      <div class="project">
+        <h4>AI Sentiment Analysis</h4>
+        <p>Created a sentiment analysis model to classify text data as positive, negative, or neutral using supervised and deep learning methods.</p>
+        <p><span>Technologies:</span> Python, Pandas, Scikit-learn, TensorFlow, NLP</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ezra | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
